@@ -1,9 +1,15 @@
-data/kaggle/
+# Kaggle data and files made by the notebooks
+**/data/kaggle/
+**/data/processed/
 *.zip
+
+# Python / Jupyter
 .ipynb_checkpoints/
 __pycache__/
-data/processed/
 .venv/
+.vscode/
+
+# Personal notes and handoff files
 PROJECT_NOTES.md
 handoff/
 handoff_*.zip
