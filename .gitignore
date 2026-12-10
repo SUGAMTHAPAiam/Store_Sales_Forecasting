@@ -1,0 +1,9 @@
+data/kaggle/
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+data/processed/
+.venv/
+PROJECT_NOTES.md
+handoff/
+handoff_*.zip
