@@ -1,5 +1,5 @@
 # Store Sales Forecasting with Weather, Holidays and Promotions
-**AIM 402 Group Project – Group [Number]**
+**AIM 402 Group Project – Group 3**
 
 We forecast daily sales **7 days ahead** for every store and product family of Corporación Favorita (Ecuador),
 and turn the forecast into a weekly **re-order and discount advisor**.
@@ -9,7 +9,7 @@ and turn the forecast into a weekly **re-order and discount advisor**.
 |---|---|---|
 | R1 Coordinator | Sugam Thapa | README, report |
 | R2 Data & EDA | Sunil Shrestha | `01_weather`, `02_merge`, `03_eda` |
-| R3 Modelling | Ajit | `04_baseline`, `05_models` |
+| R3 Modelling | Ajit Shrestha | `04_baseline`, `05_models` |
 | R4 Evaluation & Statistics | Munni Khan | `06_evaluation`, `07_stock_advisor` |
 | R5 Repo & Reproducibility | everyone | each member commits their own notebooks |
 
