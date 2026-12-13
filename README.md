@@ -1,4 +1,4 @@
-# Store Sales Forecasting with Weather, Holidays and Promotions
+# Store Sales Forecasting
 **AIM 402 Group Project – Group 3**
 
 We forecast daily sales **7 days ahead** for every store and product family of Corporación Favorita (Ecuador),
